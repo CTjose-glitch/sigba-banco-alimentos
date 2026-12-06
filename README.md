@@ -26,7 +26,7 @@ Git.
 
 Clonar el repositorio:
 
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/CTjose-glitch/sigba-banco-alimentos.git
 
 Ingresar al directorio del proyecto:
 

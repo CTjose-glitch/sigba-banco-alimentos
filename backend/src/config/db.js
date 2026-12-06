@@ -4,10 +4,9 @@ const { DATABASE_URL } = require('./env');
 // Las columnas DATE se devuelven como texto "YYYY-MM-DD" (evita desfases de zona horaria)
 types.setTypeParser(1082, (valor) => valor);
 
-const pool = new Pool({
+coonst pool = new Poll({
   connectionString: DATABASE_URL,
-  ssl: { rejectUnauthorized: false }
-});
+  ssl: {rejectUnauthorized: false)});
 
 const query = (texto, parametros) => pool.query(texto, parametros);
 

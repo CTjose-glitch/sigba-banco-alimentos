@@ -1,0 +1,88 @@
+/* TarjetaApoyo.css */
+.tarjeta {
+  max-width: 380px;
+  padding: 32px;
+  border-radius: 16px;
+  background: rgb(250, 236, 227);
+  border: 1px solid rgb(226, 210, 197);
+  box-shadow: 0 12px 32px rgba(160, 120, 85, 0.12);
+  color: #4a3b2f;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tarjeta__etiqueta {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(160, 120, 85);
+}
+
+.tarjeta__cifra {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgb(206, 182, 160);
+}
+
+.tarjeta__cifra strong {
+  font-size: 3.5rem;
+  line-height: 1;
+  font-weight: 600;
+  color: rgb(160, 120, 85);
+}
+
+.tarjeta__cifra span {
+  font-size: 0.95rem;
+}
+
+.tarjeta__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tarjeta__lista li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+}
+
+.tarjeta__punto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgb(206, 182, 160);
+  flex-shrink: 0;
+}
+
+.tarjeta__enlace {
+  align-self: flex-start;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: rgb(226, 210, 197);
+  color: #4a3b2f;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.tarjeta__enlace:hover {
+  background: rgb(206, 182, 160);
+  transform: translateX(4px);
+}
+
+@media (max-width: 600px) {
+  .tarjeta {
+    max-width: 100%;
+    padding: 24px;
+  }
+}
